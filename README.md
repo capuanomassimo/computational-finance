@@ -121,7 +121,7 @@ Open the notebooks in the `notebooks/` directory and run the cells in sequence. 
 **Massimo Capuano**  
 PhD Student in Economics and Finance
 
-- [Academic Website](https://massimocapuano.com)
+- [Personal Website](https://capuanomassimo.github.io/)
 - [ResearchGate](https://www.researchgate.net/profile/Massimo-Capuano)
 - [LinkedIn](https://it.linkedin.com/in/mascapuano)
 - [Institutional Research Profile](https://publires.unicatt.it/en/persons/massimo-capuano/)
