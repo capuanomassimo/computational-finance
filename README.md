@@ -25,6 +25,8 @@ The notebooks are organized into ten topic areas:
 
 Exploratory analysis of financial market data, including financial data acquisition and preparation, price series, returns, normalized performance and descriptive statistics.
 
+![Normalized financial prices](assets/figures/normalized_prices.png)
+
 ### 2. Financial Time Series Econometrics
 
 [Open notebook](notebooks/02_financial_time_series_econometrics/financial_time_series_econometrics.ipynb)
@@ -36,6 +38,8 @@ Time-series methods for financial data, including stationarity, dependence and e
 [Open notebook](notebooks/03_portfolio_optimization/portfolio_optimization.ipynb)
 
 Portfolio construction and optimization, including risk-return analysis and efficient frontiers.
+
+![Efficient frontier](assets/figures/efficient_frontier.png)
 
 ### 4. Asset Pricing Models
 
@@ -49,11 +53,15 @@ Empirical asset pricing methods and factor-based analysis.
 
 Option pricing methods, implied volatility and derivatives valuation.
 
+![Implied volatility surface](assets/figures/implied_volatility_surface.png)
+
 ### 6. Monte Carlo Methods
 
 [Open notebook](notebooks/06_monte_carlo/monte_carlo_methods.ipynb)
 
 Simulation methods and their applications in quantitative finance.
+
+![Monte Carlo simulation paths](assets/figures/monte_carlo_paths.png)
 
 ### 7. Financial Risk Management
 
@@ -67,11 +75,15 @@ Quantitative approaches to financial risk measurement and management.
 
 Conditional volatility models and related financial econometrics.
 
+![GARCH conditional volatility](assets/figures/garch_conditional_volatility.png)
+
 ### 9. Fixed Income and Interest Rates
 
 [Open notebook](notebooks/09_fixed_income/fixed_income_interest_rates.ipynb)
 
 Fixed-income analysis, interest rates and yield-curve scenarios.
+
+![Yield curve scenarios](assets/figures/yield_curve_scenarios.png)
 
 ### 10. Machine Learning in Finance
 
@@ -79,9 +91,7 @@ Fixed-income analysis, interest rates and yield-curve scenarios.
 
 Machine-learning methods and model interpretation in financial applications.
 
-## Selected Figures
-
-Figures are stored in `assets/figures/` and are referenced in the corresponding notebook sections.
+![Permutation importance](assets/figures/permutation_importance.png)
 
 ## Installation and Usage
 
