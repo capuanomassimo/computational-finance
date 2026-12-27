@@ -89,7 +89,7 @@ Fixed-income analysis, interest rates and yield-curve scenarios.
 
 [Open notebook](notebooks/10_machine_learning/machine_learning_in_finance.ipynb)
 
-Machine-learning methods and model interpretation in financial applications.
+Machine-learning methods for financial data, including return regression, next-day market-direction classification, volatility-proxy forecasting and chronological out-of-sample evaluation.
 
 ![Permutation importance](assets/figures/permutation_importance.png)
 
@@ -121,7 +121,7 @@ Open the notebooks in the `notebooks/` directory and run the cells in sequence. 
 **Massimo Capuano**  
 PhD Student in Economics and Finance
 
-- [Personal Website](https://capuanomassimo.github.io/)
+- [Personal Website](https://massimocapuano.com/)
 - [ResearchGate](https://www.researchgate.net/profile/Massimo-Capuano)
 - [LinkedIn](https://it.linkedin.com/in/mascapuano)
 - [Institutional Research Profile](https://publires.unicatt.it/en/persons/massimo-capuano/)
